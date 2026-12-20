@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Samrat Magazine 2027 — a free monthly digital magazine for curious minds. Explore technology, careers, creativity and youth power.">
+  <meta name="theme-color" content="#071a2c">
+  <title>Samrat Magazine 2027 | Free Digital Magazine</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/magazines.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="announcement">
+    <span class="announcement-dot"></span>
+    THE 2027 COLLECTION · FREE FOR EVERYONE
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Samrat Magazine home">
+      <span class="brand-mark">S</span>
+      <span class="brand-name">SAMRAT<span> MAGAZINE</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#issues">2027 Issues</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-cta" href="#issues">Explore issues <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> A NEW YEAR. A NEW PERSPECTIVE.</p>
+          <h1>Ideas for a<br><em>brighter</em> tomorrow.</h1>
+          <p class="hero-description">A magazine for curious minds, ambitious learners and the next generation of creators. Discover technology, careers, creativity and ideas that move you forward.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#issues">Explore the 2027 issues <span>↓</span></a>
+            <span class="free-note"><span class="free-star">✳</span> Always free. Open to all.</span>
+          </div>
+          <div class="hero-stats">
+            <div><strong>12</strong><span>Monthly issues</span></div>
+            <div><strong>100%</strong><span>Free access</span></div>
+            <div><strong>2027</strong><span>Fresh perspectives</span></div>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="cover-frame">
+            <div class="cover-topline"><span>THE 2027 COLLECTION</span><span>VOL. 01—12</span></div>
+            <img src="assets/samrat-magazine-cover.webp" alt="Samrat Magazine January cover">
+            <div class="cover-caption"><span>JANUARY 2027</span><span>FREE EDITION ↗</span></div>
+          </div>
+          <div class="floating-tag tag-free">✳ FREE<br><small>FOR ALL</small></div>
+          <div class="floating-tag tag-year">2027<br><small>EDITION</small></div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>READ · LEARN · CREATE · GROW</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="issues-section section-wrap" id="issues">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span></span> YOUR MONTHLY DOSE OF IDEAS</p>
+          <h2>The 2027 <em>issues.</em></h2>
+          <p class="section-intro">Twelve months. Countless ideas. Choose an issue and start exploring.</p>
+        </div>
+        <div class="issue-count"><strong>01—12</strong><span>JAN — DEC 2027</span></div>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input type="search" id="issueSearch" placeholder="Search a month..." aria-label="Search magazines by month">
+        </label>
+        <div class="filter-group" role="group" aria-label="Filter magazine issues">
+          <button class="filter-button active" data-filter="all">All issues</button>
+          <button class="filter-button" data-filter="available">PDF available</button>
+          <button class="filter-button" data-filter="soon">Coming soon</button>
+        </div>
+      </div>
+
+      <div class="issue-grid" id="issueGrid" aria-live="polite"></div>
+      <p class="library-note"><span>✳</span> Every issue is free to read and share. PDF links appear here as each edition is published.</p>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="manifesto-inner">
+        <div class="manifesto-symbol">S<span>✳</span></div>
+        <div>
+          <p class="eyebrow">MORE THAN A MAGAZINE</p>
+          <h2>Knowledge should<br>be <em>within reach.</em></h2>
+        </div>
+        <p class="manifesto-text">Samrat Magazine is a space for learning, fresh thinking and positive action. Our goal is simple: make useful ideas accessible to everyone and inspire young people to build their future.</p>
+      </div>
+    </section>
+
+    <section class="topics-section section-wrap">
+      <p class="eyebrow"><span></span> WHAT YOU'LL FIND INSIDE</p>
+      <h2>Curiosity has <em>no limits.</em></h2>
+      <div class="topic-grid">
+        <article class="topic-card"><span class="topic-number">01 / TECH</span><div class="topic-icon">⌘</div><h3>Technology</h3><p>AI, coding, digital skills and the tools shaping tomorrow.</p></article>
+        <article class="topic-card"><span class="topic-number">02 / CAREER</span><div class="topic-icon">↗</div><h3>Career & Growth</h3><p>Career paths, practical guidance and ideas for lifelong learning.</p></article>
+        <article class="topic-card"><span class="topic-number">03 / LIFE</span><div class="topic-icon">✳</div><h3>Life & Wellbeing</h3><p>Mindful living, happiness, habits and personal development.</p></article>
+        <article class="topic-card"><span class="topic-number">04 / PEOPLE</span><div class="topic-icon">◎</div><h3>Youth Power</h3><p>Stories, creativity and inspiration from people making a difference.</p></article>
+      </div>
+    </section>
+
+    <section class="subscribe-strip" id="contact">
+      <div><p class="eyebrow">STAY CURIOUS</p><h2>One magazine.<br><em>A world of ideas.</em></h2></div>
+      <div class="contact-copy"><p>Have an idea, article or collaboration in mind? We'd love to hear from you.</p><a class="button button-light" href="mailto:hello@samrattayade.com">Get in touch <span>↗</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span class="brand-name">SAMRAT<span> MAGAZINE</span></span></a>
+    <p>Ideas. Inspiration. A better tomorrow.</p>
+    <span class="copyright">© 2027 Samrat Magazine. Free for everyone.</span>
+  </footer>
+</body>
+</html>

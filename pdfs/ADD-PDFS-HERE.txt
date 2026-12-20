@@ -1,0 +1,1 @@
+Place your monthly PDFs in this folder. Then update ../js/magazines.js as explained in README.md.
