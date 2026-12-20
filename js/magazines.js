@@ -2,7 +2,7 @@
 // Example: pdf: "pdfs/january-2027.pdf", available: true
 // Keep the PDF filename and path exactly the same as your uploaded file.
 window.MAGAZINES = [
-  { month: "January", number: "01", pdf: "", available: false },
+  { month: "January", number: "01", pdf: "pdfs/january-2027.pdf", available: true },
   { month: "February", number: "02", pdf: "", available: false },
   { month: "March", number: "03", pdf: "", available: false },
   { month: "April", number: "04", pdf: "", available: false },
